@@ -1,0 +1,26 @@
+{
+  "name": "jiangsu-rail-digital-twin",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "fetch:osm": "node scripts/fetch-osm-railways.js",
+    "import:business": "node scripts/import-business-excel.js",
+    "import:business:dry": "node scripts/import-business-excel.js --dry-run",
+    "business:template": "node scripts/import-business-excel.js --template",
+    "check": "vite build"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "^4.7.0",
+    "leaflet": "^1.9.4",
+    "lucide-react": "^0.561.0",
+    "react": "^19.2.1",
+    "react-dom": "^19.2.1",
+    "vite": "^6.3.7",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "playwright": "^1.60.0"
+  }
+}

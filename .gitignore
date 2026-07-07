@@ -1,0 +1,21 @@
+node_modules/
+dist/
+.vite/
+.tmp/
+.npm-cache/
+
+# Local demo captures and packaged exports
+demo-*/
+*.mp4
+*.png
+*.zip
+
+# Local office/source materials not required to run the app
+*.doc
+*.docx
+~$*
+
+# Logs and environment
+*.log
+.env
+.env.*

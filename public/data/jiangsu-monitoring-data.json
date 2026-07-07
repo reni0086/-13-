@@ -1,0 +1,623 @@
+{
+  "generatedAt": "2026-07-01",
+  "region": "江苏省",
+  "sourceType": "月报摘录与样例补充",
+  "periods": [
+    {
+      "period": "2026-05",
+      "label": "2026年5月",
+      "coreIndicators": {
+        "passengerDepartures": {
+          "value": 3013.2,
+          "unit": "万人次",
+          "yoyRate": 1.2,
+          "cumulativeValue": "13722.8万人次"
+        },
+        "passengerArrivals": {
+          "value": 2996,
+          "unit": "万人次",
+          "yoyRate": 0.7,
+          "cumulativeValue": "13686.6万人次"
+        },
+        "dailyTrainPairs": {
+          "value": 803.5,
+          "unit": "对",
+          "yoyRate": 3.2,
+          "cumulativeValue": "按日均口径"
+        },
+        "freightVolume": {
+          "value": 863.1,
+          "unit": "万吨",
+          "yoyRate": -0.4,
+          "cumulativeValue": "月度口径"
+        },
+        "freightTurnover": {
+          "value": 33.6,
+          "unit": "亿吨公里",
+          "yoyRate": 6.9,
+          "cumulativeValue": "月度口径"
+        }
+      }
+    }
+  ],
+  "facilityStats": {
+    "totalMileage": 4528,
+    "totalMileageYoy": 2.1,
+    "highSpeedMileage": 2216,
+    "highSpeedMileageYoy": 3.8,
+    "highSpeedShare": 48.9,
+    "electrifiedMileage": 4182,
+    "electrificationRate": 92.4,
+    "electrificationYoy": 1.5,
+    "nationalRank": 4,
+    "lineTypeShare": [
+      {
+        "label": "高速铁路",
+        "value": 49
+      },
+      {
+        "label": "普速铁路",
+        "value": 31
+      },
+      {
+        "label": "城际铁路",
+        "value": 14
+      },
+      {
+        "label": "专支线",
+        "value": 6
+      }
+    ]
+  },
+  "monthlyTrend": [
+    {
+      "label": "1月",
+      "value": 2381.6
+    },
+    {
+      "label": "2月",
+      "value": 2706.3
+    },
+    {
+      "label": "3月",
+      "value": 2842.5
+    },
+    {
+      "label": "4月",
+      "value": 2779.2
+    },
+    {
+      "label": "5月",
+      "value": 3013.2
+    }
+  ],
+  "transportComparison": [
+    {
+      "label": "旅客发送",
+      "value": 3013.2
+    },
+    {
+      "label": "旅客到达",
+      "value": 2996
+    },
+    {
+      "label": "货物发送",
+      "value": 863.1
+    },
+    {
+      "label": "货物周转",
+      "value": 33.6
+    }
+  ],
+  "cityRailStats": [
+    {
+      "city": "南京",
+      "mileage": 612,
+      "passenger": 812.4,
+      "freight": 147.8,
+      "x": 48,
+      "y": 48
+    },
+    {
+      "city": "苏州",
+      "mileage": 438,
+      "passenger": 486.9,
+      "freight": 88.6,
+      "x": 71,
+      "y": 69
+    },
+    {
+      "city": "无锡",
+      "mileage": 286,
+      "passenger": 276.8,
+      "freight": 64.3,
+      "x": 63,
+      "y": 62
+    },
+    {
+      "city": "常州",
+      "mileage": 318,
+      "passenger": 218.5,
+      "freight": 58.4,
+      "x": 56,
+      "y": 58
+    },
+    {
+      "city": "镇江",
+      "mileage": 248,
+      "passenger": 164.3,
+      "freight": 42.8,
+      "x": 53,
+      "y": 51
+    },
+    {
+      "city": "扬州",
+      "mileage": 268,
+      "passenger": 142.1,
+      "freight": 36.4,
+      "x": 52,
+      "y": 42
+    },
+    {
+      "city": "泰州",
+      "mileage": 226,
+      "passenger": 98.6,
+      "freight": 26.7,
+      "x": 61,
+      "y": 43
+    },
+    {
+      "city": "南通",
+      "mileage": 354,
+      "passenger": 186.2,
+      "freight": 74.6,
+      "x": 73,
+      "y": 50
+    },
+    {
+      "city": "盐城",
+      "mileage": 392,
+      "passenger": 138.7,
+      "freight": 62.9,
+      "x": 67,
+      "y": 28
+    },
+    {
+      "city": "淮安",
+      "mileage": 334,
+      "passenger": 126.5,
+      "freight": 55.3,
+      "x": 47,
+      "y": 30
+    },
+    {
+      "city": "宿迁",
+      "mileage": 206,
+      "passenger": 82.4,
+      "freight": 33.8,
+      "x": 38,
+      "y": 25
+    },
+    {
+      "city": "徐州",
+      "mileage": 486,
+      "passenger": 394.6,
+      "freight": 187.5,
+      "x": 30,
+      "y": 12
+    },
+    {
+      "city": "连云港",
+      "mileage": 360,
+      "passenger": 116.9,
+      "freight": 132.4,
+      "x": 57,
+      "y": 12
+    }
+  ],
+  "passengerCityStats": [
+    {
+      "city": "南京",
+      "metricValue": 812.4,
+      "unit": "万人次",
+      "yoyRate": 2.8,
+      "rank": 1
+    },
+    {
+      "city": "苏州",
+      "metricValue": 486.9,
+      "unit": "万人次",
+      "yoyRate": 1.7,
+      "rank": 2
+    },
+    {
+      "city": "徐州",
+      "metricValue": 394.6,
+      "unit": "万人次",
+      "yoyRate": 3.1,
+      "rank": 3
+    },
+    {
+      "city": "无锡",
+      "metricValue": 276.8,
+      "unit": "万人次",
+      "yoyRate": 0.9,
+      "rank": 4
+    },
+    {
+      "city": "常州",
+      "metricValue": 218.5,
+      "unit": "万人次",
+      "yoyRate": -0.6,
+      "rank": 5
+    },
+    {
+      "city": "南通",
+      "metricValue": 186.2,
+      "unit": "万人次",
+      "yoyRate": 4.2,
+      "rank": 6
+    }
+  ],
+  "freightCityStats": [
+    {
+      "city": "徐州",
+      "metricValue": 187.5,
+      "unit": "万吨",
+      "yoyRate": 9.9,
+      "rank": 1
+    },
+    {
+      "city": "南京",
+      "metricValue": 147.8,
+      "unit": "万吨",
+      "yoyRate": 5.8,
+      "rank": 2
+    },
+    {
+      "city": "连云港",
+      "metricValue": 132.4,
+      "unit": "万吨",
+      "yoyRate": 7.1,
+      "rank": 3
+    },
+    {
+      "city": "苏州",
+      "metricValue": 88.6,
+      "unit": "万吨",
+      "yoyRate": -4.5,
+      "rank": 4
+    },
+    {
+      "city": "无锡",
+      "metricValue": 64.3,
+      "unit": "万吨",
+      "yoyRate": 2.4,
+      "rank": 5
+    },
+    {
+      "city": "泰州",
+      "metricValue": 26.7,
+      "unit": "万吨",
+      "yoyRate": 4.8,
+      "rank": 6
+    }
+  ],
+  "lineOperationStats": [
+    {
+      "lineName": "京沪高速铁路",
+      "routeRange": "徐州东~南京南",
+      "trainPairs": 92,
+      "capacityUtilization": 83,
+      "rank": 1
+    },
+    {
+      "lineName": "沪宁城际铁路",
+      "routeRange": "南京~上海",
+      "trainPairs": 128,
+      "capacityUtilization": 91,
+      "rank": 2
+    },
+    {
+      "lineName": "沪宁沿江高铁",
+      "routeRange": "南京南~太仓",
+      "trainPairs": 88,
+      "capacityUtilization": 82,
+      "rank": 3
+    },
+    {
+      "lineName": "京沪铁路",
+      "routeRange": "南京~昆山",
+      "trainPairs": 86,
+      "capacityUtilization": 76,
+      "rank": 4
+    },
+    {
+      "lineName": "陇海铁路",
+      "routeRange": "连云港东~徐州",
+      "trainPairs": 74,
+      "capacityUtilization": 68,
+      "rank": 5
+    }
+  ],
+  "constructionProjects": [
+    {
+      "id": "project-nantong-suzhou-jiashan",
+      "name": "通苏嘉甬铁路江苏段",
+      "status": "在建",
+      "progress": 62,
+      "investment": 318,
+      "owner": "省铁路集团",
+      "category": "在建",
+      "boundary": "跟踪施工边界和投资完成"
+    },
+    {
+      "id": "project-nanjing-huai-an",
+      "name": "宁淮城际铁路",
+      "status": "在建",
+      "progress": 74,
+      "investment": 286,
+      "owner": "沿线市联合推进",
+      "category": "在建",
+      "boundary": "跟踪施工边界和投资完成"
+    },
+    {
+      "id": "project-yancheng-yixing",
+      "name": "盐泰锡常宜铁路",
+      "status": "前期",
+      "progress": 28,
+      "investment": 520,
+      "owner": "省交通运输厅",
+      "category": "规划",
+      "boundary": "稳定线路边界与站点方案"
+    },
+    {
+      "id": "project-beiyanjiang",
+      "name": "北沿江高铁江苏段",
+      "status": "在建",
+      "progress": 55,
+      "investment": 430,
+      "owner": "长江沿线铁路公司",
+      "category": "在建",
+      "boundary": "跟踪施工边界和投资完成"
+    },
+    {
+      "id": "project-huning-upgrade",
+      "name": "沪宁通道能力提升工程",
+      "status": "投运",
+      "category": "投运",
+      "progress": 100,
+      "investment": 96,
+      "owner": "中国铁路上海局集团有限公司",
+      "boundary": "形成运营后评估边界"
+    },
+    {
+      "id": "project-lianyungang-port-rail",
+      "name": "连云港港区铁路专用线",
+      "status": "拟建",
+      "category": "拟建",
+      "progress": 18,
+      "investment": 64,
+      "owner": "连云港市交通运输局",
+      "boundary": "衔接港区集疏运边界"
+    }
+  ],
+  "enterpriseStats": [
+    {
+      "id": "enterprise-shanghai-bureau",
+      "name": "中国铁路上海局集团有限公司",
+      "city": "南京",
+      "type": "运营管理",
+      "revenue": 1286,
+      "passengerVolume": 13722.8,
+      "freightVolume": 4210
+    },
+    {
+      "id": "enterprise-js-railway",
+      "name": "江苏省铁路集团",
+      "city": "南京",
+      "type": "投资建设",
+      "revenue": 286,
+      "passengerVolume": 0,
+      "freightVolume": 0
+    },
+    {
+      "id": "enterprise-nanjing-metro-rail",
+      "name": "南京铁路枢纽建设公司",
+      "city": "南京",
+      "type": "项目建设",
+      "revenue": 72,
+      "passengerVolume": 0,
+      "freightVolume": 0
+    },
+    {
+      "id": "enterprise-sutong-rail",
+      "name": "苏通铁路有限公司",
+      "city": "南通",
+      "type": "线路运营",
+      "revenue": 46,
+      "passengerVolume": 386.5,
+      "freightVolume": 218.4
+    }
+  ],
+  "safetyQualityStats": [
+    {
+      "id": "safety-1",
+      "name": "营业线施工安全巡查",
+      "type": "安全检查",
+      "riskLevel": "中",
+      "status": "整改中",
+      "rectificationRate": 86,
+      "hiddenDangerCount": 18
+    },
+    {
+      "id": "safety-2",
+      "name": "道岔设备质量抽查",
+      "type": "质量监督",
+      "riskLevel": "低",
+      "status": "已闭环",
+      "rectificationRate": 100,
+      "hiddenDangerCount": 6
+    },
+    {
+      "id": "safety-3",
+      "name": "汛期线路风险排查",
+      "type": "专项排查",
+      "riskLevel": "高",
+      "status": "跟踪督办",
+      "rectificationRate": 72,
+      "hiddenDangerCount": 24
+    },
+    {
+      "id": "safety-4",
+      "name": "客站消防设施复核",
+      "type": "安全检查",
+      "riskLevel": "中",
+      "status": "已闭环",
+      "rectificationRate": 96,
+      "hiddenDangerCount": 9
+    }
+  ],
+  "environmentReports": [
+    {
+      "id": "env-1",
+      "name": "铁路沿线噪声投诉处置",
+      "city": "苏州",
+      "type": "噪声治理",
+      "status": "处理中",
+      "processingRate": 78,
+      "reportCount": 35
+    },
+    {
+      "id": "env-2",
+      "name": "施工扬尘治理上报",
+      "city": "南京",
+      "type": "施工环保",
+      "status": "已销号",
+      "processingRate": 100,
+      "reportCount": 22
+    },
+    {
+      "id": "env-3",
+      "name": "站区污水排放巡查",
+      "city": "徐州",
+      "type": "环保巡查",
+      "status": "整改中",
+      "processingRate": 82,
+      "reportCount": 18
+    },
+    {
+      "id": "env-4",
+      "name": "生态红线穿越复核",
+      "city": "盐城",
+      "type": "生态保护",
+      "status": "跟踪中",
+      "processingRate": 64,
+      "reportCount": 11
+    }
+  ],
+  "roles": [
+    {
+      "id": "admin",
+      "name": "管理员",
+      "permissions": [
+        "overview",
+        "map",
+        "facilities",
+        "operation",
+        "lines",
+        "projects",
+        "service",
+        "enterprise",
+        "safety",
+        "environment",
+        "system"
+      ],
+      "canEdit": true,
+      "description": "查看全部页面，可模拟填报和权限配置。"
+    },
+    {
+      "id": "statistician",
+      "name": "统计填报员",
+      "permissions": [
+        "overview",
+        "map",
+        "facilities",
+        "operation",
+        "lines",
+        "projects",
+        "service",
+        "enterprise"
+      ],
+      "canEdit": true,
+      "description": "可见统计和填报相关入口，隐藏安全环保和系统配置。"
+    },
+    {
+      "id": "viewer",
+      "name": "只读查看员",
+      "permissions": [
+        "overview",
+        "map",
+        "service"
+      ],
+      "canEdit": false,
+      "description": "只看驾驶舱、地图和查询结果。"
+    }
+  ],
+  "provinceHighlights": [
+    {
+      "label": "13市覆盖",
+      "value": "100%",
+      "note": "铁路统计监测全覆盖"
+    },
+    {
+      "label": "高铁亮点",
+      "value": "2216公里",
+      "note": "沿江沿海通道成网"
+    },
+    {
+      "label": "月报更新",
+      "value": "5类",
+      "note": "客运/货运/项目/安全/环保"
+    },
+    {
+      "label": "数据服务",
+      "value": "可导出",
+      "note": "上报、查询、汇总、展示"
+    }
+  ],
+  "serviceReports": [
+    {
+      "id": "service-passenger-monthly",
+      "name": "客运月报",
+      "type": "客运",
+      "reportCount": 13,
+      "completeness": 98,
+      "pendingCount": 2
+    },
+    {
+      "id": "service-freight-monthly",
+      "name": "货运月报",
+      "type": "货运",
+      "reportCount": 13,
+      "completeness": 96,
+      "pendingCount": 3
+    },
+    {
+      "id": "service-station-flow",
+      "name": "重点站客流监测",
+      "type": "客运",
+      "reportCount": 28,
+      "completeness": 95,
+      "pendingCount": 4
+    },
+    {
+      "id": "service-freight-yard",
+      "name": "货场装卸监测",
+      "type": "货运",
+      "reportCount": 21,
+      "completeness": 93,
+      "pendingCount": 5
+    }
+  ]
+}

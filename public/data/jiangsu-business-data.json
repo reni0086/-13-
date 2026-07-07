@@ -1,0 +1,1158 @@
+{
+  "generatedAt": "2026-06-17",
+  "region": "江苏省",
+  "lines": [
+    {
+      "id": "line-beijing-shanghai",
+      "name": "京沪铁路",
+      "displayName": "京沪铁路",
+      "routeRange": "南京~昆山",
+      "aliases": [
+        "京沪线"
+      ],
+      "lineType": "普速铁路",
+      "mainTrackCount": 2,
+      "designSpeed": "160 km/h",
+      "electrification": "25kV交流",
+      "trainControl": "CTCS-2/既有线列控",
+      "trackType": "有砟轨道",
+      "maintenanceWindow": "垂直天窗",
+      "mainTrackSpacing": "4.2 m",
+      "sectionTrainPairs": 86,
+      "capacityUtilization": 76,
+      "remainingCapacity": 24,
+      "operationStats": {
+        "sectionTrainPairs": 86,
+        "capacityUtilization": 76,
+        "remainingCapacity": 24
+      },
+      "mileageStops": [
+        {
+          "name": "南京",
+          "mileage": 0,
+          "coord": [
+            118.7917,
+            32.0887
+          ]
+        },
+        {
+          "name": "镇江",
+          "mileage": 64,
+          "coord": [
+            119.4465,
+            32.2035
+          ]
+        },
+        {
+          "name": "常州",
+          "mileage": 136,
+          "coord": [
+            119.9737,
+            31.7736
+          ]
+        },
+        {
+          "name": "无锡",
+          "mileage": 175,
+          "coord": [
+            120.3124,
+            31.5901
+          ]
+        },
+        {
+          "name": "苏州",
+          "mileage": 217,
+          "coord": [
+            120.6064,
+            31.3314
+          ]
+        },
+        {
+          "name": "昆山",
+          "mileage": 252,
+          "coord": [
+            120.9644,
+            31.3856
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "from": "南京",
+          "to": "镇江",
+          "trainPairs": 64,
+          "capacityUtilization": 72,
+          "remainingCapacity": 28,
+          "fromCoord": [
+            118.7917,
+            32.0887
+          ],
+          "toCoord": [
+            119.4465,
+            32.2035
+          ]
+        },
+        {
+          "from": "镇江",
+          "to": "常州",
+          "trainPairs": 78,
+          "capacityUtilization": 76,
+          "remainingCapacity": 24,
+          "fromCoord": [
+            119.4465,
+            32.2035
+          ],
+          "toCoord": [
+            119.9737,
+            31.7736
+          ]
+        },
+        {
+          "from": "常州",
+          "to": "无锡",
+          "trainPairs": 86,
+          "capacityUtilization": 81,
+          "remainingCapacity": 19,
+          "fromCoord": [
+            119.9737,
+            31.7736
+          ],
+          "toCoord": [
+            120.3124,
+            31.5901
+          ]
+        },
+        {
+          "from": "无锡",
+          "to": "苏州",
+          "trainPairs": 90,
+          "capacityUtilization": 84,
+          "remainingCapacity": 16,
+          "fromCoord": [
+            120.3124,
+            31.5901
+          ],
+          "toCoord": [
+            120.6064,
+            31.3314
+          ]
+        },
+        {
+          "from": "苏州",
+          "to": "昆山",
+          "trainPairs": 82,
+          "capacityUtilization": 77,
+          "remainingCapacity": 23,
+          "fromCoord": [
+            120.6064,
+            31.3314
+          ],
+          "toCoord": [
+            120.9644,
+            31.3856
+          ]
+        }
+      ]
+    },
+    {
+      "id": "line-beijing-shanghai-hsr",
+      "name": "京沪高速铁路",
+      "displayName": "京沪高速铁路",
+      "routeRange": "徐州东~南京南",
+      "aliases": [
+        "京沪高铁",
+        "京沪高速线"
+      ],
+      "lineType": "高速铁路",
+      "mainTrackCount": 2,
+      "designSpeed": "350 km/h",
+      "electrification": "25kV交流",
+      "trainControl": "CTCS-3",
+      "trackType": "无砟轨道",
+      "maintenanceWindow": "夜间综合天窗",
+      "mainTrackSpacing": "5.0 m",
+      "sectionTrainPairs": 92,
+      "capacityUtilization": 83,
+      "remainingCapacity": 17,
+      "operationStats": {
+        "sectionTrainPairs": 92,
+        "capacityUtilization": 83,
+        "remainingCapacity": 17
+      },
+      "mileageStops": [
+        {
+          "name": "徐州东",
+          "mileage": 0,
+          "coord": [
+            117.3056,
+            34.2669
+          ]
+        },
+        {
+          "name": "宿州东",
+          "mileage": 68,
+          "coord": [
+            117.2993,
+            33.6388
+          ]
+        },
+        {
+          "name": "蚌埠南",
+          "mileage": 124,
+          "coord": [
+            117.4489,
+            32.9014
+          ]
+        },
+        {
+          "name": "滁州",
+          "mileage": 218,
+          "coord": [
+            118.3349,
+            32.3036
+          ]
+        },
+        {
+          "name": "南京南",
+          "mileage": 276,
+          "coord": [
+            118.7965,
+            31.9704
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "from": "徐州东",
+          "to": "宿州东",
+          "trainPairs": 76,
+          "capacityUtilization": 79,
+          "remainingCapacity": 21,
+          "fromCoord": [
+            117.3056,
+            34.2669
+          ],
+          "toCoord": [
+            117.2993,
+            33.6388
+          ]
+        },
+        {
+          "from": "宿州东",
+          "to": "蚌埠南",
+          "trainPairs": 84,
+          "capacityUtilization": 82,
+          "remainingCapacity": 18,
+          "fromCoord": [
+            117.2993,
+            33.6388
+          ],
+          "toCoord": [
+            117.4489,
+            32.9014
+          ]
+        },
+        {
+          "from": "蚌埠南",
+          "to": "滁州",
+          "trainPairs": 91,
+          "capacityUtilization": 86,
+          "remainingCapacity": 14,
+          "fromCoord": [
+            117.4489,
+            32.9014
+          ],
+          "toCoord": [
+            118.3349,
+            32.3036
+          ]
+        },
+        {
+          "from": "滁州",
+          "to": "南京南",
+          "trainPairs": 92,
+          "capacityUtilization": 83,
+          "remainingCapacity": 17,
+          "fromCoord": [
+            118.3349,
+            32.3036
+          ],
+          "toCoord": [
+            118.7965,
+            31.9704
+          ]
+        }
+      ]
+    },
+    {
+      "id": "line-shanghai-nanjing-ic",
+      "name": "沪宁城际铁路",
+      "displayName": "沪宁城际铁路",
+      "routeRange": "南京~上海",
+      "aliases": [
+        "沪宁城际"
+      ],
+      "lineType": "城际铁路",
+      "mainTrackCount": 2,
+      "designSpeed": "350 km/h",
+      "electrification": "25kV交流",
+      "trainControl": "CTCS-3",
+      "trackType": "无砟轨道",
+      "maintenanceWindow": "夜间综合天窗",
+      "mainTrackSpacing": "5.0 m",
+      "sectionTrainPairs": 128,
+      "capacityUtilization": 91,
+      "remainingCapacity": 9,
+      "operationStats": {
+        "sectionTrainPairs": 128,
+        "capacityUtilization": 91,
+        "remainingCapacity": 9
+      },
+      "mileageStops": [
+        {
+          "name": "南京",
+          "mileage": 0,
+          "coord": [
+            118.7917,
+            32.0887
+          ]
+        },
+        {
+          "name": "镇江",
+          "mileage": 64,
+          "coord": [
+            119.4465,
+            32.2035
+          ]
+        },
+        {
+          "name": "常州",
+          "mileage": 129,
+          "coord": [
+            119.9737,
+            31.7736
+          ]
+        },
+        {
+          "name": "无锡",
+          "mileage": 168,
+          "coord": [
+            120.3124,
+            31.5901
+          ]
+        },
+        {
+          "name": "苏州",
+          "mileage": 210,
+          "coord": [
+            120.6064,
+            31.3314
+          ]
+        },
+        {
+          "name": "上海",
+          "mileage": 301,
+          "coord": [
+            121.4557,
+            31.2496
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "from": "南京",
+          "to": "镇江",
+          "trainPairs": 104,
+          "capacityUtilization": 82,
+          "remainingCapacity": 18,
+          "fromCoord": [
+            118.7917,
+            32.0887
+          ],
+          "toCoord": [
+            119.4465,
+            32.2035
+          ]
+        },
+        {
+          "from": "镇江",
+          "to": "常州",
+          "trainPairs": 118,
+          "capacityUtilization": 88,
+          "remainingCapacity": 12,
+          "fromCoord": [
+            119.4465,
+            32.2035
+          ],
+          "toCoord": [
+            119.9737,
+            31.7736
+          ]
+        },
+        {
+          "from": "常州",
+          "to": "无锡",
+          "trainPairs": 128,
+          "capacityUtilization": 91,
+          "remainingCapacity": 9,
+          "fromCoord": [
+            119.9737,
+            31.7736
+          ],
+          "toCoord": [
+            120.3124,
+            31.5901
+          ]
+        },
+        {
+          "from": "无锡",
+          "to": "苏州",
+          "trainPairs": 124,
+          "capacityUtilization": 89,
+          "remainingCapacity": 11,
+          "fromCoord": [
+            120.3124,
+            31.5901
+          ],
+          "toCoord": [
+            120.6064,
+            31.3314
+          ]
+        },
+        {
+          "from": "苏州",
+          "to": "上海",
+          "trainPairs": 112,
+          "capacityUtilization": 86,
+          "remainingCapacity": 14,
+          "fromCoord": [
+            120.6064,
+            31.3314
+          ],
+          "toCoord": [
+            121.4557,
+            31.2496
+          ]
+        }
+      ]
+    },
+    {
+      "id": "line-shanghai-nanjing-riverside-hsr",
+      "name": "沪宁沿江高铁",
+      "displayName": "沪宁沿江高铁",
+      "routeRange": "南京南~太仓",
+      "aliases": [
+        "沪宁沿江高速线",
+        "沪宁沿江高速铁路",
+        "南沿江城际铁路"
+      ],
+      "lineType": "高速铁路",
+      "mainTrackCount": 2,
+      "designSpeed": "350 km/h",
+      "electrification": "25kV交流",
+      "trainControl": "CTCS-3",
+      "trackType": "无砟轨道",
+      "maintenanceWindow": "0:00-4:00",
+      "mainTrackSpacing": "5.0 m",
+      "mileageStops": [
+        {
+          "name": "南京南",
+          "mileage": 0,
+          "coord": [
+            118.7931,
+            31.9708
+          ]
+        },
+        {
+          "name": "高新园所",
+          "mileage": 16
+        },
+        {
+          "name": "句容",
+          "mileage": 41,
+          "coord": [
+            119.1667,
+            31.9233
+          ]
+        },
+        {
+          "name": "金坛",
+          "mileage": 86,
+          "coord": [
+            119.539,
+            31.6973
+          ]
+        },
+        {
+          "name": "武进",
+          "mileage": 125,
+          "coord": [
+            119.9424,
+            31.6605
+          ]
+        },
+        {
+          "name": "江阴",
+          "mileage": 165,
+          "coord": [
+            120.275,
+            31.8636
+          ]
+        },
+        {
+          "name": "张家港",
+          "mileage": 210,
+          "coord": [
+            120.6692,
+            31.8194
+          ]
+        },
+        {
+          "name": "常熟",
+          "mileage": 227,
+          "coord": [
+            120.7761,
+            31.6992
+          ]
+        },
+        {
+          "name": "岳东村所",
+          "mileage": 270
+        },
+        {
+          "name": "太仓",
+          "mileage": 275,
+          "coord": [
+            121.1917,
+            31.5136
+          ]
+        }
+      ],
+      "stops": [
+        {
+          "stationName": "南京南",
+          "mileageKm": 0
+        },
+        {
+          "stationName": "高新园所",
+          "mileageKm": 16
+        },
+        {
+          "stationName": "句容",
+          "mileageKm": 41
+        },
+        {
+          "stationName": "金坛",
+          "mileageKm": 86
+        },
+        {
+          "stationName": "武进",
+          "mileageKm": 125
+        },
+        {
+          "stationName": "江阴",
+          "mileageKm": 165
+        },
+        {
+          "stationName": "张家港",
+          "mileageKm": 210
+        },
+        {
+          "stationName": "常熟",
+          "mileageKm": 227
+        },
+        {
+          "stationName": "岳东村所",
+          "mileageKm": 270
+        },
+        {
+          "stationName": "太仓",
+          "mileageKm": 275
+        }
+      ],
+      "sections": [
+        {
+          "from": "南京南",
+          "to": "句容",
+          "trainPairs": 82,
+          "capacityUtilization": 78,
+          "remainingCapacity": 22,
+          "fromCoord": [
+            118.7931,
+            31.9708
+          ],
+          "toCoord": [
+            119.1667,
+            31.9233
+          ]
+        },
+        {
+          "from": "句容",
+          "to": "金坛",
+          "trainPairs": 86,
+          "capacityUtilization": 81,
+          "remainingCapacity": 19,
+          "fromCoord": [
+            119.1667,
+            31.9233
+          ],
+          "toCoord": [
+            119.539,
+            31.6973
+          ]
+        },
+        {
+          "from": "金坛",
+          "to": "武进",
+          "trainPairs": 90,
+          "capacityUtilization": 84,
+          "remainingCapacity": 16,
+          "fromCoord": [
+            119.539,
+            31.6973
+          ],
+          "toCoord": [
+            119.9424,
+            31.6605
+          ]
+        },
+        {
+          "from": "武进",
+          "to": "江阴",
+          "trainPairs": 88,
+          "capacityUtilization": 82,
+          "remainingCapacity": 18,
+          "fromCoord": [
+            119.9424,
+            31.6605
+          ],
+          "toCoord": [
+            120.275,
+            31.8636
+          ]
+        },
+        {
+          "from": "江阴",
+          "to": "张家港",
+          "trainPairs": 84,
+          "capacityUtilization": 79,
+          "remainingCapacity": 21,
+          "fromCoord": [
+            120.275,
+            31.8636
+          ],
+          "toCoord": [
+            120.6692,
+            31.8194
+          ]
+        },
+        {
+          "from": "张家港",
+          "to": "常熟",
+          "trainPairs": 80,
+          "capacityUtilization": 76,
+          "remainingCapacity": 24,
+          "fromCoord": [
+            120.6692,
+            31.8194
+          ],
+          "toCoord": [
+            120.7761,
+            31.6992
+          ]
+        },
+        {
+          "from": "常熟",
+          "to": "太仓",
+          "trainPairs": 78,
+          "capacityUtilization": 74,
+          "remainingCapacity": 26,
+          "fromCoord": [
+            120.7761,
+            31.6992
+          ],
+          "toCoord": [
+            121.1917,
+            31.5136
+          ]
+        }
+      ]
+    },
+    {
+      "id": "line-longhai",
+      "name": "陇海铁路",
+      "displayName": "陇海铁路",
+      "routeRange": "连云港东~徐州",
+      "aliases": [
+        "陇海线"
+      ],
+      "lineType": "普速铁路",
+      "mainTrackCount": 2,
+      "designSpeed": "160 km/h",
+      "electrification": "25kV交流",
+      "trainControl": "CTCS-2/既有线列控",
+      "trackType": "有砟轨道",
+      "maintenanceWindow": "垂直天窗",
+      "mainTrackSpacing": "4.2 m",
+      "sectionTrainPairs": 74,
+      "capacityUtilization": 68,
+      "remainingCapacity": 32,
+      "operationStats": {
+        "sectionTrainPairs": 74,
+        "capacityUtilization": 68,
+        "remainingCapacity": 32
+      },
+      "mileageStops": [
+        {
+          "name": "连云港东",
+          "mileage": 0,
+          "coord": [
+            119.3348,
+            34.7186
+          ]
+        },
+        {
+          "name": "连云港",
+          "mileage": 20,
+          "coord": [
+            119.1792,
+            34.5966
+          ]
+        },
+        {
+          "name": "东海县",
+          "mileage": 65,
+          "coord": [
+            118.7599,
+            34.5362
+          ]
+        },
+        {
+          "name": "新沂",
+          "mileage": 109,
+          "coord": [
+            118.3432,
+            34.3818
+          ]
+        },
+        {
+          "name": "邳州",
+          "mileage": 146,
+          "coord": [
+            117.9587,
+            34.3141
+          ]
+        },
+        {
+          "name": "徐州",
+          "mileage": 210,
+          "coord": [
+            117.2072,
+            34.2678
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "from": "连云港东",
+          "to": "连云港",
+          "trainPairs": 42,
+          "capacityUtilization": 55,
+          "remainingCapacity": 45,
+          "fromCoord": [
+            119.3348,
+            34.7186
+          ],
+          "toCoord": [
+            119.1792,
+            34.5966
+          ]
+        },
+        {
+          "from": "连云港",
+          "to": "东海县",
+          "trainPairs": 58,
+          "capacityUtilization": 63,
+          "remainingCapacity": 37,
+          "fromCoord": [
+            119.1792,
+            34.5966
+          ],
+          "toCoord": [
+            118.7599,
+            34.5362
+          ]
+        },
+        {
+          "from": "东海县",
+          "to": "新沂",
+          "trainPairs": 74,
+          "capacityUtilization": 68,
+          "remainingCapacity": 32,
+          "fromCoord": [
+            118.7599,
+            34.5362
+          ],
+          "toCoord": [
+            118.3432,
+            34.3818
+          ]
+        },
+        {
+          "from": "新沂",
+          "to": "邳州",
+          "trainPairs": 71,
+          "capacityUtilization": 66,
+          "remainingCapacity": 34,
+          "fromCoord": [
+            118.3432,
+            34.3818
+          ],
+          "toCoord": [
+            117.9587,
+            34.3141
+          ]
+        },
+        {
+          "from": "邳州",
+          "to": "徐州",
+          "trainPairs": 69,
+          "capacityUtilization": 64,
+          "remainingCapacity": 36,
+          "fromCoord": [
+            117.9587,
+            34.3141
+          ],
+          "toCoord": [
+            117.2072,
+            34.2678
+          ]
+        }
+      ]
+    },
+    {
+      "id": "line-5b81-676d-9ad8-901f-94c1-8def",
+      "name": "宁杭高速铁路",
+      "aliases": [
+        "宁杭高速线",
+        "宁杭高铁",
+        "宁杭客专",
+        "宁杭高速铁路"
+      ],
+      "mileageStops": [],
+      "sections": [],
+      "displayName": "宁杭高速线",
+      "routeRange": "南京南~杭州东",
+      "lineType": "高速铁路",
+      "mainTrackCount": 2,
+      "designSpeed": "350 km/h",
+      "electrification": "25kV交流",
+      "trainControl": "CTCS-3",
+      "trackType": "无砟轨道",
+      "maintenanceWindow": "夜间综合天窗",
+      "mainTrackSpacing": "5.0 m"
+    }
+  ],
+  "facilities": [
+    {
+      "id": "facility-nanjing-south-emu-depot",
+      "name": "南京南动车运用所",
+      "type": "动车所",
+      "province": "江苏省",
+      "city": "南京市",
+      "district": "雨花台区",
+      "coord": [
+        118.8079,
+        31.9576
+      ],
+      "storageTrackCount": 47,
+      "storedTrainCount": 47,
+      "rollingStockRows": [
+        {
+          "model": "CR400BF",
+          "designSpeedKmh": 350,
+          "formationCars": 8,
+          "assignedSets": 52
+        },
+        {
+          "model": "CR400BF-A",
+          "designSpeedKmh": 350,
+          "formationCars": 16,
+          "assignedSets": 20
+        }
+      ]
+    },
+    {
+      "id": "facility-xuzhou-east-emu-depot",
+      "name": "徐州东动车运用所",
+      "type": "动车所",
+      "province": "江苏省",
+      "city": "徐州市",
+      "district": "贾汪区",
+      "coord": [
+        117.3188,
+        34.2742
+      ],
+      "storageTrackCount": 32,
+      "storedTrainCount": 29,
+      "rollingStockRows": [
+        {
+          "model": "CR400AF",
+          "designSpeedKmh": 350,
+          "formationCars": 8,
+          "assignedSets": 26
+        },
+        {
+          "model": "CR400BF",
+          "designSpeedKmh": 350,
+          "formationCars": 8,
+          "assignedSets": 18
+        },
+        {
+          "model": "CRH380B",
+          "designSpeedKmh": 350,
+          "formationCars": 8,
+          "assignedSets": 12
+        }
+      ]
+    },
+    {
+      "id": "facility-suzhou-storage-yard",
+      "name": "苏州存车场",
+      "type": "存车场",
+      "province": "江苏省",
+      "city": "苏州市",
+      "district": "姑苏区",
+      "coord": [
+        120.6144,
+        31.3338
+      ],
+      "storageTrackCount": 18,
+      "storedTrainCount": 16,
+      "rollingStockRows": [
+        {
+          "model": "CRH2A",
+          "designSpeedKmh": 250,
+          "formationCars": 8,
+          "assignedSets": 14
+        },
+        {
+          "model": "CRH380D",
+          "designSpeedKmh": 350,
+          "formationCars": 8,
+          "assignedSets": 9
+        },
+        {
+          "model": "CR300BF",
+          "designSpeedKmh": 250,
+          "formationCars": 8,
+          "assignedSets": 7
+        }
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "station-nanjing-south",
+      "name": "南京南站",
+      "aliases": [
+        "南京南"
+      ],
+      "coord": [
+        118.7965,
+        31.9704
+      ],
+      "bureau": "中国铁路上海局集团有限公司",
+      "yardScale": "15台28线",
+      "arrivalDepartureTrackLength": "650 m",
+      "connectedLines": [
+        "京沪高速铁路",
+        "沪宁城际铁路",
+        "宁杭高速铁路",
+        "沪宁沿江高铁"
+      ],
+      "connectedLineTags": [
+        {
+          "name": "京沪高铁",
+          "tone": "red"
+        },
+        {
+          "name": "宁杭高铁",
+          "tone": "red"
+        },
+        {
+          "name": "宁安城际",
+          "tone": "red"
+        },
+        {
+          "name": "沪宁沿江高铁",
+          "tone": "red"
+        },
+        {
+          "name": "宁蓉线",
+          "tone": "yellow"
+        },
+        {
+          "name": "仙宁线",
+          "tone": "purple"
+        },
+        {
+          "name": "宁杭南京南联络线",
+          "tone": "purple"
+        }
+      ],
+      "yards": [
+        {
+          "name": "京沪场",
+          "platformRange": "1-10站台",
+          "lines": "京沪高铁  宁杭南京南联络线",
+          "scale": "6台10线（含2条正线，无独立正线）"
+        },
+        {
+          "name": "宁杭场",
+          "platformRange": "11-22站台",
+          "lines": "宁杭高铁  宁蓉线",
+          "scale": "7台12线（含2条正线，无独立正线）"
+        },
+        {
+          "name": "宁安场",
+          "platformRange": "23-28站台",
+          "lines": "宁安城际  沪宁沿江高铁  仙宁线",
+          "scale": "4台6线（含2条正线，无独立正线）"
+        }
+      ],
+      "storageTrackCount": 12,
+      "capacityUtilization": 86,
+      "operationStats": {
+        "totalTrainCount": 840,
+        "upTrainCount": 226,
+        "downTrainCount": 614
+      },
+      "assignedRollingStock": [
+        "CR400BF",
+        "CRH380BL"
+      ],
+      "stopTrainCount": 356,
+      "trackStopCounts": [
+        {
+          "track": "1道",
+          "count": 22,
+          "utilization": 71,
+          "remainingCapacity": 29
+        },
+        {
+          "track": "6道",
+          "count": 31,
+          "utilization": 88,
+          "remainingCapacity": 12
+        },
+        {
+          "track": "12道",
+          "count": 26,
+          "utilization": 79,
+          "remainingCapacity": 21
+        }
+      ]
+    },
+    {
+      "id": "station-suzhou",
+      "name": "苏州站",
+      "aliases": [
+        "苏州"
+      ],
+      "coord": [
+        120.6064,
+        31.3314
+      ],
+      "bureau": "中国铁路上海局集团有限公司",
+      "yardScale": "7台16线",
+      "arrivalDepartureTrackLength": "650 m",
+      "connectedLines": [
+        "京沪铁路",
+        "沪宁城际铁路"
+      ],
+      "storageTrackCount": 6,
+      "capacityUtilization": 78,
+      "operationStats": {
+        "totalTrainCount": 218,
+        "upTrainCount": 112,
+        "downTrainCount": 106
+      },
+      "assignedRollingStock": [
+        "CRH2A",
+        "CRH380D"
+      ],
+      "stopTrainCount": 218,
+      "trackStopCounts": [
+        {
+          "track": "2道",
+          "count": 19,
+          "utilization": 64,
+          "remainingCapacity": 36
+        },
+        {
+          "track": "5道",
+          "count": 24,
+          "utilization": 82,
+          "remainingCapacity": 18
+        },
+        {
+          "track": "9道",
+          "count": 16,
+          "utilization": 55,
+          "remainingCapacity": 45
+        }
+      ]
+    },
+    {
+      "id": "station-xuzhou-east",
+      "name": "徐州东站",
+      "aliases": [
+        "徐州东"
+      ],
+      "coord": [
+        117.3056,
+        34.2669
+      ],
+      "bureau": "中国铁路上海局集团有限公司",
+      "yardScale": "13台28线",
+      "arrivalDepartureTrackLength": "650 m",
+      "connectedLines": [
+        "京沪高速铁路",
+        "徐兰高速铁路"
+      ],
+      "storageTrackCount": 10,
+      "capacityUtilization": 73,
+      "operationStats": {
+        "totalTrainCount": 620,
+        "upTrainCount": 310,
+        "downTrainCount": 310
+      },
+      "assignedRollingStock": [
+        "CR400AF",
+        "CRH380B"
+      ],
+      "stopTrainCount": 241,
+      "trackStopCounts": [
+        {
+          "track": "3道",
+          "count": 20,
+          "utilization": 66,
+          "remainingCapacity": 34
+        },
+        {
+          "track": "8道",
+          "count": 25,
+          "utilization": 80,
+          "remainingCapacity": 20
+        },
+        {
+          "track": "14道",
+          "count": 18,
+          "utilization": 59,
+          "remainingCapacity": 41
+        }
+      ]
+    }
+  ]
+}
